@@ -7,4 +7,8 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
+  optimizeDeps: {
+    include: ['swiper/react', 'swiper/vue'],
+    exclude: ['swiper']
+  }
 })

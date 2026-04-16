@@ -1,5 +1,6 @@
 import { createBrowserRouter } from "react-router";
 import RootLayout from "../layouts/RootLayout";
+import Home from "../pages/Home/Home/Home";
 
 export const router = createBrowserRouter([
     {
@@ -8,7 +9,7 @@ export const router = createBrowserRouter([
         children: [
             {
                 path: "/", // Home Page
-                element: <div className="p-10 text-center"><h1>Welcome to BookCourier!</h1></div>,
+                element: <Home />,
             },
             {
                 path: "books", // All Books Page
